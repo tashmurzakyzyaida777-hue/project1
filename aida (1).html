@@ -1,0 +1,34 @@
+<!-- <script>
+let word = prompt("созду жаз:");
+let reversed = word.split("").reverse().join("");
+if (word === reversed){
+	alert("Бул соз полиндром!");
+}
+else{
+	alert("Бул соз полиндром эмес!");
+}
+</script> -->
+
+
+<script>
+  let ticket = prompt("билеттин санын жазыныз (6 сан)"); 
+  if (ticket.length < 6) {
+    alert("сан жетишсиз!");
+  } else if (ticket.length > 6) {
+    alert("сан ашыкча!");
+  } else {
+    let z = Number(ticket[0]);
+    let i = Number(ticket[1]);
+    let r = Number(ticket[2]);
+    let e = Number(ticket[3]);
+    let g = Number(ticket[4]);
+    let m = Number(ticket[5]);
+    let sum1 = z + i + r;
+    let sum2 = e + g + m;
+    if (sum1 === sum2) {
+      alert("бактылуу билет!");
+    } else {
+      alert("бактысыз билет!");
+    }
+  }
+</script>
